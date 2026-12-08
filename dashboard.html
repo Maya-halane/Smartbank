@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartbank | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Smartbank</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="dashboard.html">dashboard</a></li>
+                <li><a href="savings.html">Savings</a></li>
+                <li><a href="transaction.html">transaction</a></li>
+                <li><a href="transfer.html">Transfer</a></li>
+                <li><a href="deposit.html">deposit/withdrawal</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="dashboard-section">
+            <div class="dashboard-welcome">
+                <id="welcomeName">Welcome to SmartBank</h2>
+                <p>here's an overview of your Smartbank account.</p>
+            </div>
+            <div class="balance-card">
+                <div class="balance-info">
+                    <p>Total account</p>
+                    <h3 id="balance">KES 0.00</h3>
+                    <span>account number: **** 4821</span>
+                </div>
+            </div>
+            <div class="quick-actions">
+                <h2>Quick Actions</h2>
+                <p>What would you like to do today</p>
+                <div class="actions-container">
+                    <div class="action-card">
+                        <h3>Deposit</h3>
+                        <p>Add money to your Smartbank account</p>
+                        <a href="deposit.html">Make a deposit</a>
+                    </div>
+                    <div class="action-card">
+                        <h3>Transfer</h3>
+                        <p>Send money to another account</p>
+                        <a href="transfer.html">Transfer money</a>
+                    </div>
+                    <div class="action-card">
+                        <h3>Withdraw</h3>
+                        <p>Withdraw money from your accounts</p>
+                        <a href="deposit.html">Withdraw money</a>
+                    </div>
+                </div>
+            </div>
+            <div class="account-details">
+                <h2>Account Information</h2>
+                <div class="details-container">
+                    <div class="detail-card">
+                        <h3>Account Holder</h3>
+                        <p id="accountHolder">Not logged in</p>
+                    </div>
+                    <div class="detail-card">
+                        <h3>Account Number</h3>
+                        <p>**** **** 4821</p>
+                    </div>
+                </div>
+            </div>
+            <div class="recent-transaction">
+                <h2>Recent transaction</h2>
+                <p>Keep track of your latest account activity</p>
+                <div class="transactions-container">
+                    <div class="transaction-item">
+                        <h3>Grocery shopping</h3>
+                        <span>November 28, 2026</span>
+                    </div>
+                    <p class="expense">-$85.00</p>
+                </div>
+                <div class="transaction-item">
+                    <div>
+                        <h3>Salary payment</h3>
+                        <span>November 27, 2026</span>
+                    </div>
+                    <p class="income">+$2000.00</p>
+                </div>
+                <div class="transaction-item">
+                    <div>
+                        <h3>Electricity bill</h3>
+                        <span>November25, 2026</span>
+                    </div>
+                    <p class="expense">-$45.00</p>
+                </div>
+                <div class="transaction-item">
+                    <div>
+                        <h3>Online transfer</h3>
+                        <span>November 23, 2026</span>
+                    </div>
+                    <p class="expense">-$120.00</p>
+                </div>
+                <a href="transaction.html" class="view-transactions">View All Transactions</a>
+            </div>
+        </section>
+    </main>
+    <footer class="dashboard-footer">
+        <p>& copy; 2026 Smartbank. All rights reserved.</p>
+        <p>Your money, your future, our priority</p>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

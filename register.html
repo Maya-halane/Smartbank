@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartbank | Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Smartbank</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="dashboard.html">dashboard</a></li>
+                <li><a href="savings.html">Savings</a></li>
+                <li><a href="transaction.html">transaction</a></li>
+                <li><a href="transfer.html">Transfer</a></li>
+                <li><a href="deposit.html">deposit/withdrawal</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="register-section">
+            <div class="register-card">
+                <h2>Create your account</h2>
+                <p>Join smartbank and manage your money with ease</p>
+                <form id="registerForm">
+                    <label for="fullname">Full name</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                    <label for="confirm password">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required>
+                    <button type="submit">Create account</button>
+                </form>
+              <p id="message"></p>
+             <p>Already have an account? <a href="login.html">Log in here</a></p> 
+            </div>
+        </section>
+    </main>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

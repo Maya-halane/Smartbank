@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartbank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Smartbank</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="dashboard.html">dashboard</a></li>
+                <li><a href="savings.html">Savings</a></li>
+                <li><a href="transaction.html">transaction</a></li>
+                <li><a href="transfer.html">transfer</a></li>
+                <li><a href="deposit.html">deposit/withdrawal</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="transactions-page">
+            <div class="transaction-heading">
+                <h2>Transaction history</h2>
+                <p>Review your recent account activity</p>
+            </div>
+            <div class="transaction-history-card">
+                <h3>All transactions</h3>
+                <div class="transaction-table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>date</th>
+                                <th>description</th>
+                                <th>type</th>
+                                <th>Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody id="transactions-list">
+                           
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

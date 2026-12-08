@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartbank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Smartbank</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="savings.html">Savings</a></li>
+                <li><a href="transaction.html">transaction</a></li>
+                <li><a href="transfer.html">Transfer</a></li>
+                <li><a href="deposit.html">deposit/withdraw</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="deposit-section">
+            <h2>Deposit & Withdraw</h2>
+            <p>Manage money in and out of your Smartbank account</p>
+            <div class="money-card">
+                <h3>Account balance</h3>
+                <p class="balance-amount" id="deposit-balance">KES 0.00</p>
+            </div>
+            <div class="money-card">
+                <h3>Make a Deposit</h3>
+                <form id="deposit-form">
+                    <label for="deposit-amount">Deposit amount ($)</label>
+                    <input type="number" id="deposit-amount" name="deposit-amount" min="1" placeholder="enter amount" required>
+                    <button type="submit">Deposit</button>
+                </form>
+            </div>
+            <div class="money-card">
+                <h3>Make a Withdraw</h3>
+                <form id="withdrawal-form">
+                    <label for="withdrawal-amount">withdrawal Amount ($)</label>
+                    <input type="number" id="withdrawal-amount" name="withdrawal-amount" min="1" placeholder="enter amount" required>
+                    <button type="submit">Withdraw</button>
+                </form>
+            </div>
+             <div class="money-card">
+                <h3>Recent transaction</h3>
+                <div id="transaction-history">
+                    <p>no transactions yet</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
